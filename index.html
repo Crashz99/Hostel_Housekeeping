@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blue Door Hostel — Housekeeping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-brand">
+      <div class="brand-icon">🚪</div>
+      <div class="brand-text">
+        <span class="brand-name">Blue Door Hostel</span>
+        <span class="brand-sub">Housekeeping Control Panel</span>
+      </div>
+    </div>
+
+    <div class="status-bar">
+      <div class="status-chip chip-clean">
+        <span class="chip-dot"></span>
+        <span class="chip-label">CLEAN</span>
+        <span class="chip-count" id="count-clean">0</span>
+      </div>
+      <div class="status-chip chip-cleaning">
+        <span class="chip-dot"></span>
+        <span class="chip-label">CLEANING</span>
+        <span class="chip-count" id="count-cleaning">0</span>
+      </div>
+      <div class="status-chip chip-dirty">
+        <span class="chip-dot"></span>
+        <span class="chip-label">DIRTY</span>
+        <span class="chip-count" id="count-dirty">0</span>
+      </div>
+      <div class="status-chip chip-maintenance">
+        <span class="chip-dot"></span>
+        <span class="chip-label">MAINTENANCE</span>
+        <span class="chip-count" id="count-maintenance">0</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main class="site-main">
+
+    <!-- Controls bar -->
+    <section class="controls-bar" aria-label="Search and filter">
+      <div class="search-wrapper">
+        <span class="search-icon">⌕</span>
+        <input
+          type="text"
+          id="search-input"
+          class="search-input"
+          placeholder="Filter by room number…"
+          aria-label="Filter rooms by number"
+          autocomplete="off"
+        />
+        <button class="search-clear" id="search-clear" aria-label="Clear search" hidden>✕</button>
+      </div>
+      <div class="controls-actions">
+        <button class="btn-reset" id="btn-reset-all" title="Reset all rooms to default state">↺ RESET ALL</button>
+      </div>
+    </section>
+
+    <!-- Room grid -->
+    <section class="room-section" aria-label="Room grid">
+      <div class="room-grid" id="room-grid" role="list">
+        <!-- Cards injected by script.js -->
+      </div>
+      <p class="no-results" id="no-results" hidden>No rooms match your search.</p>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <span>Blue Door Hostel · Housekeeping System</span>
+    <span class="footer-time" id="footer-time"></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
