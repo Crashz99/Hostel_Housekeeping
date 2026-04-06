@@ -63,8 +63,36 @@
         <button class="search-clear" id="search-clear" aria-label="Clear search" hidden>✕</button>
       </div>
       <div class="controls-actions">
+        <select id="status-filter" class="control-select" aria-label="Filter by room status">
+          <option value="all">All Statuses</option>
+          <option value="dirty">Dirty</option>
+          <option value="cleaning">Cleaning</option>
+          <option value="clean">Clean</option>
+        </select>
+        <label class="control-toggle" title="Show only rooms that need maintenance">
+          <input type="checkbox" id="maintenance-only" />
+          <span>Maintenance only</span>
+        </label>
+        <button class="btn-reset" id="btn-export" title="Export room data report">⇩ EXPORT</button>
+        <button class="btn-reset" id="btn-import" title="Import room data report">⇧ IMPORT</button>
         <button class="btn-reset" id="btn-reset-all" title="Reset all rooms to default state">↺ RESET ALL</button>
       </div>
+    </section>
+    <input type="file" id="import-file" accept="application/json" hidden />
+
+    <section class="analytics-grid" aria-label="Dashboard insights">
+      <article class="analytics-card">
+        <span class="analytics-label">Completion Rate</span>
+        <span class="analytics-value" id="completion-rate">0%</span>
+      </article>
+      <article class="analytics-card">
+        <span class="analytics-label">Cleaned Today</span>
+        <span class="analytics-value" id="cleaned-today">0</span>
+      </article>
+      <article class="analytics-card">
+        <span class="analytics-label">Most Busy Staff</span>
+        <span class="analytics-value" id="busiest-staff">-</span>
+      </article>
     </section>
 
     <!-- Room grid -->

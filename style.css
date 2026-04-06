@@ -269,6 +269,63 @@ body {
   box-shadow: 0 0 12px rgba(61,127,255,0.25);
 }
 
+.control-select {
+  padding: 10px 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-mid);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+}
+
+.control-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.control-toggle input {
+  accent-color: var(--maintenance-blue);
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.analytics-card {
+  border: 1px solid var(--border-mid);
+  background: linear-gradient(160deg, rgba(61,127,255,0.08), rgba(61,127,255,0.01));
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.analytics-label {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--text-muted);
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.analytics-value {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+}
+
 /* ── ROOM GRID ──────────────────────────────────────────────── */
 .room-section { }
 
@@ -437,6 +494,38 @@ body {
 
 .status-clean  .status-badge { background: var(--clean-green-dim);    color: var(--clean-green);   }
 .status-clean  .status-badge::before { background: var(--clean-green); }
+
+.field-label {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  color: var(--text-muted);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.card-select,
+.card-note {
+  width: 100%;
+  border: 1px solid var(--border-mid);
+  border-radius: var(--radius-sm);
+  background: rgba(255,255,255,0.03);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 6px 8px;
+}
+
+.card-note {
+  resize: vertical;
+  min-height: 56px;
+}
+
+.last-updated {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
 
 /* Update button */
 .btn-update {
